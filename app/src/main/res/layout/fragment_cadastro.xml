@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CadastroFragment"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50px"
+        android:textSize="32dp"
+        android:text="CADASTRO CLIENTE"
+        android:layout_marginBottom="50px"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:id="@+id/labelNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Nome:"
+        />
+
+    <EditText
+        android:id="@+id/campoNome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="Nome / Fantasia"
+        />
+
+    <TextView
+        android:id="@+id/labelDocumento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Documento:"
+        />
+
+    <EditText
+        android:id="@+id/campoDocumento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="CPF / CNPJ"
+        />
+
+    <TextView
+        android:id="@+id/labelTelefone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Telefone:"
+        />
+
+    <EditText
+        android:id="@+id/campoTelefone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="Telefone"
+        />
+
+    <TextView
+        android:id="@+id/labelEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="E-mail:"
+        />
+
+    <EditText
+        android:id="@+id/campoEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="E-mail"
+        />
+
+
+    <TextView
+        android:id="@+id/labelCep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="CEP:"
+        />
+
+    <EditText
+        android:id="@+id/campoCep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="CEP"
+        />
+
+    <Button
+        android:id="@+id/botaoCadastro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100px"
+        android:layout_gravity="center"
+        android:text="CADASTRAR"
+        android:textSize="22dp"
+        android:textStyle="bold"
+        />
+
+</LinearLayout>

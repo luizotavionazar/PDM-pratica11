@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".VisualizacaoFragment"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50px"
+        android:textSize="32dp"
+        android:text="FICHA CLIENTE"
+        android:layout_marginBottom="50px"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:id="@+id/label2Nome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Nome:"
+        />
+
+    <TextView
+        android:id="@+id/campo2Nome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="Nome Demonstração da Silva"
+        android:textColor="@color/black"
+        android:textSize="22dp"
+        />
+
+    <TextView
+        android:id="@+id/label2Documento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Documento:"
+        />
+
+    <TextView
+        android:id="@+id/campo2Documento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="123.456.789-00"
+        android:textColor="@color/black"
+        android:textSize="22dp"
+        />
+
+    <TextView
+        android:id="@+id/label2Telefone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="Telefone:"
+        />
+
+    <TextView
+        android:id="@+id/campo2Telefone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="(38) 99828-6294"
+        android:textColor="@color/black"
+        android:textSize="22dp"
+        />
+
+    <TextView
+        android:id="@+id/label2Email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="E-mail:"
+        />
+
+    <TextView
+        android:id="@+id/campo2Email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="email@demonstracao.com"
+        android:textColor="@color/black"
+        android:textSize="22dp"
+        />
+
+
+    <TextView
+        android:id="@+id/label2Cep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:textSize="16dp"
+        android:text="CEP:"
+        />
+
+    <TextView
+        android:id="@+id/campo2Cep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20px"
+        android:layout_marginLeft="120px"
+        android:layout_marginRight="120px"
+        android:hint="38600-210"
+        android:textColor="@color/black"
+        android:textSize="22dp"
+        />
+
+</LinearLayout>
